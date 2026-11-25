@@ -7,6 +7,7 @@
 - [[Farming and Cooking|Farming-and-Cooking]]
 - [[Power and Storage|Power-and-Storage]]
 - [[Mobs and Breeding|Mobs-and-Breeding]]
+- [[NPC Villages|NPC-Villages]]
 - [[World and Biomes|World-and-Biomes]]
 - [[Multiplayer and Server Guide|Multiplayer-and-Server-Guide]]
 - [[Commands and Permissions|Commands-and-Permissions]]
